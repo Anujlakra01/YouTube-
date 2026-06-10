@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>YT Auto Uploader Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white p-8">
+    <div class="max-w-2xl mx-auto bg-gray-800 p-10 rounded-3xl">
+        <h1 class="text-4xl font-bold text-center mb-8">🚀 YT Auto Uploader Pro</h1>
+        
+        <div class="mb-8">
+            <h2>1. Upload client_secrets.json</h2>
+            <form action="/upload_credentials" method="post" enctype="multipart/form-data">
+                <input type="file" name="file" accept=".json" class="block w-full my-4">
+                <button type="submit" class="bg-red-600 px-6 py-3 rounded-xl">Upload</button>
+            </form>
+        </div>
+        
+        <div>
+            <h2>2. Paste Video URL</h2>
+            <input id="url" placeholder="https://youtube.com/..." class="w-full p-4 bg-gray-700 rounded-xl my-4">
+            <button onclick="process()" class="bg-green-600 px-8 py-4 rounded-xl">Auto Process</button>
+        </div>
+    </div>
+    <script>
+        async function process() {
+            alert("URL processing started! (Full version coming soon)");
+        }
+    </script>
+</body>
+</html>
